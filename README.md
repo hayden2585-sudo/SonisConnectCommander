@@ -1,5 +1,3 @@
-[Reading 53 lines from start (total: 53 lines, 0 remaining)]
-
 ﻿# SonisConnectCommander 0.2.0
 
 Token-free local Windows read-only filesystem access foundation for Soniscore.
@@ -53,5 +51,3 @@ The manual live-KIV integration check is kiv_access_audit.integration.mjs. Run i
 - Search excerpts are limited to five matching lines per file and 240 characters per excerpt.
 - The browser companion, real CLI model adapter, approval queue, durable audit log, UI automation, signed/ACL-protected installation and end-to-end desktop interaction are not implemented.
 - This release is a local read-only access plane, not a general desktop-control replacement and not evidence that any model client has already been connected.
-
-[executed on device: DESKTOP-PKT4ISM (1f04b9a4-f36b-4693-8a32-6e75098ed211)]
