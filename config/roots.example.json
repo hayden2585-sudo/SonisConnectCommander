@@ -1,0 +1,10 @@
+﻿{
+  "version": 1,
+  "roots": [
+    { "id": "kiv_current", "path": "C:\\PATH\\TO\\KIV\\Current", "access": "read" },
+    { "id": "kiv_new", "path": "C:\\PATH\\TO\\KIV\\New", "access": "read" },
+    { "id": "kiv_roadmap", "path": "C:\\PATH\\TO\\KIV\\Roadmap", "access": "read" },
+    { "id": "standalone_references", "path": "C:\\PATH\\TO\\Standalone References", "access": "read" },
+    { "id": "sonisbridge", "path": "C:\\PATH\\TO\\SonisBridge", "access": "read" }
+  ]
+}

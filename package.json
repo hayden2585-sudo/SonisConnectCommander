@@ -1,0 +1,17 @@
+{
+  "name": "sonis-connect-commander",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Token-free local read-only filesystem and desktop access foundation for Soniscore",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  }
+}

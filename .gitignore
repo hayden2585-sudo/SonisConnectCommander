@@ -1,0 +1,16 @@
+﻿node_modules/
+config/roots.json
+.mcp.json
+browser-bridge/config.json
+.env
+.env.*
+*.log
+*.jsonl
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.codex/
+.zed/
